@@ -1,0 +1,130 @@
+[
+  {
+    "sample": "p15_1713.png",
+    "status": "uncertain",
+    "predictions": [
+      {
+        "class": "Apple rust leaf",
+        "confidence": 0.4794
+      }
+    ]
+  },
+  {
+    "sample": "p16_1724.png",
+    "status": "uncertain",
+    "predictions": [
+      {
+        "class": "Peach leaf",
+        "confidence": 0.4921
+      },
+      {
+        "class": "Apple leaf",
+        "confidence": 0.441
+      },
+      {
+        "class": "Cherry leaf",
+        "confidence": 0.3128
+      }
+    ]
+  },
+  {
+    "sample": "p17_1743.png",
+    "status": "affected",
+    "predictions": [
+      {
+        "class": "Tomato Septoria leaf spot",
+        "confidence": 0.7866
+      }
+    ]
+  },
+  {
+    "sample": "p18_1754.png",
+    "status": "healthy_prediction",
+    "predictions": [
+      {
+        "class": "Apple leaf",
+        "confidence": 0.9866
+      }
+    ]
+  },
+  {
+    "sample": "p18_1758.png",
+    "status": "affected",
+    "predictions": [
+      {
+        "class": "Apple Scab Leaf",
+        "confidence": 0.7349
+      }
+    ]
+  },
+  {
+    "sample": "p19_1769.png",
+    "status": "healthy_prediction",
+    "predictions": [
+      {
+        "class": "Blueberry leaf",
+        "confidence": 0.8338
+      }
+    ]
+  },
+  {
+    "sample": "p19_1773.png",
+    "status": "healthy_prediction",
+    "predictions": [
+      {
+        "class": "Bell_pepper leaf",
+        "confidence": 0.778
+      }
+    ]
+  },
+  {
+    "sample": "p20_1784.png",
+    "status": "uncertain",
+    "predictions": [
+      {
+        "class": "Peach leaf",
+        "confidence": 0.4074
+      }
+    ]
+  },
+  {
+    "sample": "p20_1788.png",
+    "status": "uncertain",
+    "predictions": [
+      {
+        "class": "Corn leaf blight",
+        "confidence": 0.4074
+      }
+    ]
+  },
+  {
+    "sample": "p21_1799.png",
+    "status": "affected",
+    "predictions": [
+      {
+        "class": "Corn rust leaf",
+        "confidence": 0.6697
+      }
+    ]
+  },
+  {
+    "sample": "p21_1803.png",
+    "status": "healthy_prediction",
+    "predictions": [
+      {
+        "class": "grape leaf",
+        "confidence": 0.9307
+      }
+    ]
+  },
+  {
+    "sample": "p22_1814.png",
+    "status": "healthy_prediction",
+    "predictions": [
+      {
+        "class": "Soyabean leaf",
+        "confidence": 0.9848
+      }
+    ]
+  }
+]

@@ -1,0 +1,717 @@
+[
+  {
+    "title": "Apple scab",
+    "crop": "Apple",
+    "description": "A fungal condition that can affect apple leaves and fruit.",
+    "symptoms": [
+      "Olive or dark spots on leaves",
+      "Spots may merge and leaves may fall"
+    ],
+    "treatment": [
+      "Collect fallen infected leaves and monitor new growth.",
+      "Ask an adviser whether a locally registered, correctly timed fungicide is needed."
+    ],
+    "prevention": [
+      "Choose resistant varieties where suitable.",
+      "Reduce fallen-leaf buildup and prolonged leaf wetness."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/apple-scab"
+      }
+    ],
+    "id": 0,
+    "model_class": "Apple Scab Leaf",
+    "slug": "apple-scab-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Apple: healthy leaf class",
+    "crop": "Apple",
+    "description": "The model has a healthy apple leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 1,
+    "model_class": "Apple leaf",
+    "slug": "apple-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Apple rust",
+    "crop": "Apple",
+    "description": "A rust-class prediction on apple foliage; confirm the type of rust before treatment.",
+    "symptoms": [
+      "Yellow-orange leaf spots",
+      "Raised structures may form beneath spots"
+    ],
+    "treatment": [
+      "Monitor leaf loss; mild infection may be tolerated.",
+      "Have nearby juniper galls and infected branches assessed before pruning."
+    ],
+    "prevention": [
+      "Select rust-resistant apples when available.",
+      "Consider nearby alternate hosts when planning new plantings."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/cedar-apple-rust"
+      }
+    ],
+    "id": 2,
+    "model_class": "Apple rust leaf",
+    "slug": "apple-rust-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Bell pepper: healthy leaf class",
+    "crop": "Bell pepper",
+    "description": "The model has a healthy bell pepper leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 3,
+    "model_class": "Bell_pepper leaf",
+    "slug": "bell-pepper-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Bell pepper leaf spot",
+    "crop": "Bell pepper",
+    "description": "A pepper leaf-spot class, often associated with bacterial spot; a photo cannot establish the pathogen.",
+    "symptoms": [
+      "Water-soaked spots that become brown",
+      "Leaf spotting with possible fruit damage"
+    ],
+    "treatment": [
+      "Avoid handling wet plants and check neighbouring plants.",
+      "Ask an adviser to confirm bacterial disease before considering registered treatments."
+    ],
+    "prevention": [
+      "Use disease-free seed or transplants.",
+      "Use drip irrigation and rotate away from peppers."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/agriculture/peppers/bacterial-spot/"
+      }
+    ],
+    "id": 4,
+    "model_class": "Bell_pepper leaf spot",
+    "slug": "bell-pepper-leaf-spot",
+    "healthy": false
+  },
+  {
+    "title": "Blueberry: healthy leaf class",
+    "crop": "Blueberry",
+    "description": "The model has a healthy blueberry leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 5,
+    "model_class": "Blueberry leaf",
+    "slug": "blueberry-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Cherry: healthy leaf class",
+    "crop": "Cherry",
+    "description": "The model has a healthy cherry leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 6,
+    "model_class": "Cherry leaf",
+    "slug": "cherry-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Corn gray leaf spot",
+    "crop": "Corn",
+    "description": "A fungal leaf-spot condition that can progress during warm, humid weather.",
+    "symptoms": [
+      "Rectangular grey or tan lesions between veins"
+    ],
+    "treatment": [
+      "Track spread and seek advice if important yield-supporting leaves are affected.",
+      "A locally registered fungicide may be appropriate after field assessment."
+    ],
+    "prevention": [
+      "Use resistant hybrids where available.",
+      "Keep scouting records, especially during humid periods."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://blog-crop-news.extension.umn.edu/2024/04/strategic-farming-lets-talk-crops.html"
+      }
+    ],
+    "id": 7,
+    "model_class": "Corn Gray leaf spot",
+    "slug": "corn-gray-leaf-spot",
+    "healthy": false
+  },
+  {
+    "title": "Corn leaf blight",
+    "crop": "Corn",
+    "description": "A broad corn-blight class. The exact blight pathogen needs confirmation.",
+    "symptoms": [
+      "Long tan or grey-green lesions",
+      "Lesions can merge into blighted areas"
+    ],
+    "treatment": [
+      "Inspect multiple plants and document lesion shape and spread.",
+      "Seek a field diagnosis before selecting a fungicide."
+    ],
+    "prevention": [
+      "Use locally suitable disease-resistant hybrids.",
+      "Scout lower and upper leaves during wet weather."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/corn/leavesspotsstreaks.html"
+      }
+    ],
+    "id": 8,
+    "model_class": "Corn leaf blight",
+    "slug": "corn-leaf-blight",
+    "healthy": false
+  },
+  {
+    "title": "Corn rust",
+    "crop": "Corn",
+    "description": "Rust fungi form spore-producing pustules on corn leaves; identify the rust type locally.",
+    "symptoms": [
+      "Rusty brown pustules",
+      "Spores may rub off the leaf"
+    ],
+    "treatment": [
+      "Monitor the amount of rust and crop growth stage.",
+      "Consult an adviser about early fungicide use if field risk warrants it."
+    ],
+    "prevention": [
+      "Choose resistant corn hybrids.",
+      "Scout after prolonged cool, wet conditions."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn"
+      }
+    ],
+    "id": 9,
+    "model_class": "Corn rust leaf",
+    "slug": "corn-rust-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Peach: healthy leaf class",
+    "crop": "Peach",
+    "description": "The model has a healthy peach leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 10,
+    "model_class": "Peach leaf",
+    "slug": "peach-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Potato: healthy leaf class",
+    "crop": "Potato",
+    "description": "The model has a healthy potato leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 11,
+    "model_class": "Potato leaf",
+    "slug": "potato-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Potato early blight",
+    "crop": "Potato",
+    "description": "A fungal condition often affecting older or stressed potato foliage.",
+    "symptoms": [
+      "Brown target-like spots",
+      "Older leaves may yellow and drop"
+    ],
+    "treatment": [
+      "Reduce plant stress through appropriate water and nutrition.",
+      "Ask about registered fungicides only if disease threatens production."
+    ],
+    "prevention": [
+      "Maintain suitable growing conditions.",
+      "Monitor older leaves and manage volunteer host plants."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/"
+      }
+    ],
+    "id": 12,
+    "model_class": "Potato leaf early blight",
+    "slug": "potato-leaf-early-blight",
+    "healthy": false
+  },
+  {
+    "title": "Potato late blight",
+    "crop": "Potato",
+    "description": "A potentially fast-spreading disease favoured by wet, humid conditions.",
+    "symptoms": [
+      "Irregular water-soaked patches",
+      "Darkened leaves and possible pale growth underneath"
+    ],
+    "treatment": [
+      "Seek prompt local diagnosis when symptoms spread quickly.",
+      "Prevent movement of suspect plant material and ask about locally approved disease control."
+    ],
+    "prevention": [
+      "Use certified planting material.",
+      "Avoid overhead irrigation and manage infected crop debris."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/late-blight/"
+      }
+    ],
+    "id": 13,
+    "model_class": "Potato leaf late blight",
+    "slug": "potato-leaf-late-blight",
+    "healthy": false
+  },
+  {
+    "title": "Raspberry: healthy leaf class",
+    "crop": "Raspberry",
+    "description": "The model has a healthy raspberry leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 14,
+    "model_class": "Raspberry leaf",
+    "slug": "raspberry-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Soybean: healthy leaf class",
+    "crop": "Soybean",
+    "description": "The model has a healthy soybean leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 15,
+    "model_class": "Soyabean leaf",
+    "slug": "soyabean-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Squash powdery mildew",
+    "crop": "Squash",
+    "description": "A fungal condition recognised by powdery patches on leaves and vines.",
+    "symptoms": [
+      "White powdery leaf patches",
+      "Older foliage may decline"
+    ],
+    "treatment": [
+      "Check both leaf surfaces and the extent of infection.",
+      "Ask about locally registered control if the disease is spreading."
+    ],
+    "prevention": [
+      "Use resistant varieties where available.",
+      "Allow airflow and monitor established plants regularly."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini"
+      }
+    ],
+    "id": 16,
+    "model_class": "Squash Powdery mildew leaf",
+    "slug": "squash-powdery-mildew-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Strawberry: healthy leaf class",
+    "crop": "Strawberry",
+    "description": "The model has a healthy strawberry leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 17,
+    "model_class": "Strawberry leaf",
+    "slug": "strawberry-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Tomato early blight",
+    "crop": "Tomato",
+    "description": "A fungal leaf disease often first visible on older tomato leaves.",
+    "symptoms": [
+      "Dark spots with target-like rings",
+      "Older leaves develop blighted areas"
+    ],
+    "treatment": [
+      "Reduce infected crop residue and inspect neighbouring plants.",
+      "Discuss a registered fungicide with an adviser if conditions favour spread."
+    ],
+    "prevention": [
+      "Rotate crops and manage volunteer hosts.",
+      "Keep foliage dry where practical."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/"
+      }
+    ],
+    "id": 18,
+    "model_class": "Tomato Early blight leaf",
+    "slug": "tomato-early-blight-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Tomato Septoria leaf spot",
+    "crop": "Tomato",
+    "description": "A leaf-spot disease that can move upward from lower tomato foliage.",
+    "symptoms": [
+      "Small spots with pale centres and dark margins"
+    ],
+    "treatment": [
+      "Remove limited affected foliage without heavily defoliating the plant.",
+      "Seek diagnosis if spotting continues."
+    ],
+    "prevention": [
+      "Mulch, stake plants, and water at soil level.",
+      "Avoid working among wet plants."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases"
+      }
+    ],
+    "id": 19,
+    "model_class": "Tomato Septoria leaf spot",
+    "slug": "tomato-septoria-leaf-spot",
+    "healthy": false
+  },
+  {
+    "title": "Tomato: healthy leaf class",
+    "crop": "Tomato",
+    "description": "The model has a healthy tomato leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 20,
+    "model_class": "Tomato leaf",
+    "slug": "tomato-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Tomato bacterial spot",
+    "crop": "Tomato",
+    "description": "A bacterial leaf-spot class that may also affect tomato fruit.",
+    "symptoms": [
+      "Brown or black leaf spots",
+      "Fruit may develop raised spots"
+    ],
+    "treatment": [
+      "Keep leaves dry and avoid handling wet plants.",
+      "Confirm the cause before any chemical control."
+    ],
+    "prevention": [
+      "Use clean planting material; do not save seed from affected plants.",
+      "Rotate crops and improve airflow."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases"
+      }
+    ],
+    "id": 21,
+    "model_class": "Tomato leaf bacterial spot",
+    "slug": "tomato-leaf-bacterial-spot",
+    "healthy": false
+  },
+  {
+    "title": "Tomato late blight",
+    "crop": "Tomato",
+    "description": "A rapidly spreading disease that can damage foliage and fruit in favourable weather.",
+    "symptoms": [
+      "Expanding water-soaked dark patches",
+      "Pale growth may appear under affected leaves"
+    ],
+    "treatment": [
+      "Seek prompt confirmation of rapidly spreading symptoms.",
+      "Ask an adviser about locally registered late-blight controls."
+    ],
+    "prevention": [
+      "Use clean transplants and remove volunteer host plants.",
+      "Avoid sprinkler irrigation and prolonged leaf wetness."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/late-blight/"
+      }
+    ],
+    "id": 22,
+    "model_class": "Tomato leaf late blight",
+    "slug": "tomato-leaf-late-blight",
+    "healthy": false
+  },
+  {
+    "title": "Tomato mosaic virus",
+    "crop": "Tomato",
+    "description": "A virus-class prediction associated with mottled or distorted foliage. Exact virus identity requires testing.",
+    "symptoms": [
+      "Light and dark mottling",
+      "Distorted or narrow foliage"
+    ],
+    "treatment": [
+      "There is no curative spray for an infected plant.",
+      "Confirm infection and ask about removal and sanitation."
+    ],
+    "prevention": [
+      "Use clean seed and resistant cultivars where available.",
+      "Clean hands and tools to reduce mechanical spread."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/tobacco-mosaic/"
+      }
+    ],
+    "id": 23,
+    "model_class": "Tomato leaf mosaic virus",
+    "slug": "tomato-leaf-mosaic-virus",
+    "healthy": false
+  },
+  {
+    "title": "Tomato yellow-leaf virus",
+    "crop": "Tomato",
+    "description": "A broad yellow-virus class, commonly associated with yellow leaf curl; confirm the diagnosis.",
+    "symptoms": [
+      "Yellowing and upward curling",
+      "Stunted growth and poor flower retention"
+    ],
+    "treatment": [
+      "There is no curative spray for an infected plant.",
+      "Seek confirmation and discuss infected-plant removal and whitefly management."
+    ],
+    "prevention": [
+      "Use resistant, virus-free transplants where available.",
+      "Monitor whiteflies and manage weeds and volunteers."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+      }
+    ],
+    "id": 24,
+    "model_class": "Tomato leaf yellow virus",
+    "slug": "tomato-leaf-yellow-virus",
+    "healthy": false
+  },
+  {
+    "title": "Tomato leaf mold",
+    "crop": "Tomato",
+    "description": "A fungal condition favoured by high humidity, often in protected cultivation.",
+    "symptoms": [
+      "Yellow patches above",
+      "Olive or brown velvety growth below"
+    ],
+    "treatment": [
+      "Improve ventilation and remove infected residue.",
+      "Discuss registered fungicides with an adviser after confirmation."
+    ],
+    "prevention": [
+      "Use drip irrigation, spacing, and clean growing structures.",
+      "Reduce high humidity around foliage."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold"
+      }
+    ],
+    "id": 25,
+    "model_class": "Tomato mold leaf",
+    "slug": "tomato-mold-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Tomato spider-mite damage",
+    "crop": "Tomato",
+    "description": "Feeding damage from mites, rather than a fungal disease. Inspect the underside of leaves.",
+    "symptoms": [
+      "Fine pale stippling",
+      "Bronzing or webbing in heavier infestations"
+    ],
+    "treatment": [
+      "Confirm mites with a hand lens.",
+      "Reduce water stress and discuss a crop-labelled soap or oil if needed."
+    ],
+    "prevention": [
+      "Reduce dust and protect natural predators.",
+      "Avoid unnecessary broad-spectrum insecticides."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/"
+      }
+    ],
+    "id": 26,
+    "model_class": "Tomato two spotted spider mites leaf",
+    "slug": "tomato-two-spotted-spider-mites-leaf",
+    "healthy": false
+  },
+  {
+    "title": "Grape: healthy leaf class",
+    "crop": "Grape",
+    "description": "The model has a healthy grape leaf category. Matching this class does not prove that the whole plant is disease-free.",
+    "symptoms": [
+      "Inspect both leaf surfaces for spots, wilting, webbing, or unusual growth."
+    ],
+    "treatment": [
+      "No disease-specific treatment is indicated by this class alone.",
+      "If visible symptoms remain, take a clearer close-up and seek local advice."
+    ],
+    "prevention": [
+      "Monitor plants regularly and use suitable watering and nutrition.",
+      "Use clean tools and planting material, and maintain appropriate spacing."
+    ],
+    "sources": [],
+    "id": 27,
+    "model_class": "grape leaf",
+    "slug": "grape-leaf",
+    "healthy": true
+  },
+  {
+    "title": "Grape black rot",
+    "crop": "Grape",
+    "description": "A fungal condition that can cause leaf spots and shrivelled, dark berries.",
+    "symptoms": [
+      "Tan leaf spots with dark edges",
+      "Berries may become dark mummies"
+    ],
+    "treatment": [
+      "Remove rotted fruit and improve canopy airflow.",
+      "Seek confirmation before planning locally registered disease control."
+    ],
+    "prevention": [
+      "Maintain pruning and training for airflow.",
+      "Remove infected fruit and leaf debris."
+    ],
+    "sources": [
+      {
+        "title": "University extension guidance",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-grapes-in-the-home-garden"
+      }
+    ],
+    "id": 28,
+    "model_class": "grape leaf black rot",
+    "slug": "grape-leaf-black-rot",
+    "healthy": false
+  }
+]
