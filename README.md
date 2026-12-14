@@ -1,8 +1,5 @@
 # AgriScan Web — TypeScript + Python
-
-A high-contrast black/white farmer website with a React + TypeScript frontend,
-Python FastAPI backend, real local account login, and your unchanged YOLO model.
-There is **no Streamlit runtime dependency**.
+This is a project which can identify different types of Leaf Diseases via ML and give an appropriate remedy to fix it . 
 
 ## Run in VS Code on Windows
 
